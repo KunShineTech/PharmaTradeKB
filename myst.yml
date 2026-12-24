@@ -1,0 +1,43 @@
+version: 1
+project:
+  title: 药仓业务智能经营知识库
+  description: 基于 AI 与定时任务的药品采销决策：上游比价、下游需求、差价回报、销售策略与情报体系
+  toc:
+    - file: intro.md
+    - title: 第一篇　业务总览
+      children:
+        - file: chapters/01-business-model.md
+    - title: 第二篇　上游价格发现
+      children:
+        - file: chapters/02-upstream-price-discovery.md
+    - title: 第三篇　下游需求发掘
+      children:
+        - file: chapters/03-downstream-demand.md
+    - title: 第四篇　盈利与投资回报
+      children:
+        - file: chapters/04-margin-roi.md
+    - title: 第五篇　资金测算与销售策略
+      children:
+        - file: chapters/05-capital-sales-strategy.md
+    - title: 第六篇　客户情报体系
+      children:
+        - file: chapters/06-customer-intelligence.md
+    - title: 第七篇　政策与市场舆情
+      children:
+        - file: chapters/07-policy-sentiment.md
+    - title: 第八篇　供应商情报
+      children:
+        - file: chapters/08-supplier-intelligence.md
+    - title: 第九篇　采销流程加速
+      children:
+        - file: chapters/09-process-acceleration.md
+    - title: 第十篇　数据与技术架构
+      children:
+        - file: chapters/10-tech-architecture.md
+    - title: 第十一篇　实施路线图
+      children:
+        - file: chapters/11-roadmap.md
+site:
+  template: D:\PharmaTradeKB\.theme\template.yml
+  options:
+    favicon: favicon.ico

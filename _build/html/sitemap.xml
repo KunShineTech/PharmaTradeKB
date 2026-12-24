@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="http://pre.render/sitemap_style.xsl" ?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>http://pre.render</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/business-model</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/upstream-price-discovery</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/downstream-demand</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/margin-roi</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/capital-sales-strategy</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/customer-intelligence</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/policy-sentiment</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/supplier-intelligence</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/process-acceleration</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/tech-architecture</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/roadmap</loc>
+  </url>
+</urlset>
